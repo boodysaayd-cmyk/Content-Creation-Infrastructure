@@ -1,0 +1,19 @@
+{
+  "images": [
+    "shots/01.png",
+    "shots/02.png",
+    "shots/03.png",
+    "shots/04.png",
+    "shots/05.png",
+    "shots/06.png"
+  ],
+  "audio": "voice_clean.wav",
+  "subtitles": "subs.srt",
+  "out": "output/final.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "zoom": 1.08,
+  "fade": 0.4,
+  "durations": [6.0, 7.0, 6.5, 8.0, 7.5, 6.0]
+}

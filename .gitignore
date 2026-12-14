@@ -1,0 +1,65 @@
+# ===== وسايط الفيديو والصوت والصور (مش بنرفعها على جيت هاب) =====
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.srt
+*.ass
+output/
+renders/
+exports/
+temp/
+tmp/
+*.log
+
+# لو عايز ترفع صورة صغيرة كعينة، ارفعها بالإجبار:  git add -f preview.png
+
+# ===== موديلات الذكاء الاصطناعي (حجمها كبير جدا) =====
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.bin
+models/
+checkpoints/
+loras/
+cache/
+
+# ===== بيئة بايثون =====
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ===== أسرار ومفاتيح (ممنوع ترفعها) =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+secrets/
+token.txt
+*token*.json
+credentials.json
+client_secret*.json
+
+# ===== إعدادات الجهاز =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
